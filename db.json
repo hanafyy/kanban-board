@@ -1,0 +1,61 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "API integration",
+      "description": "Connect frontend to REST API endpoints",
+      "column": "backlog",
+      "priority": "high"
+    },
+    {
+      "id": "2",
+      "title": "signup tests",
+      "description": "Write tests for utility functions and hooks",
+      "column": "backlog",
+      "priority": "low"
+    },
+    {
+      "id": "3",
+      "title": "Performance audit",
+      "description": "Lighthouse scores and bundle analysis",
+      "column": "in_progress",
+      "priority": "low"
+    },
+    {
+      "id": "4",
+      "title": "Notification system",
+      "description": "Toast notifications and in-app alerts",
+      "column": "in_progress",
+      "priority": "medium"
+    },
+    {
+      "id": "6",
+      "title": "Authentication flow",
+      "description": "Implement login, signup, and password reset screens",
+      "column": "review",
+      "priority": "high"
+    },
+    {
+      "id": "8",
+      "title": "Dark mode support",
+      "description": "Add theme toggle and CSS variable switching",
+      "column": "review",
+      "priority": "medium"
+    },
+    {
+      "id": "9",
+      "title": "Dashboard layout",
+      "description": "Build responsive sidebar and main content area",
+      "column": "review",
+      "priority": "medium"
+    },
+    {
+      "id": "10",
+      "title": "Design system tokens",
+      "description": "Set up color palette, typography, and spacing scales",
+      "column": "done",
+      "priority": "high"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
